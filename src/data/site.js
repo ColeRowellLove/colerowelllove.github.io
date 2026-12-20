@@ -37,7 +37,7 @@ export const experience = [
     id: 'earthdynamicsai',
     dates: 'May 2026 – Present',
     place: 'Vancouver, BC',
-    title: 'Data Engineer',
+    title: 'AI Engineer (official title: Data Engineer)',
     org: 'Earth Dynamics AI',
     orgUrl: 'https://earthdynamics.ai',
     summary: 'AI agent and ML pipeline for mineral prospectivity analysis.',
