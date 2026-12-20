@@ -42,9 +42,10 @@ export const experience = [
     orgUrl: 'https://earthdynamics.ai',
     summary: 'AI agent and ML pipeline for mineral prospectivity analysis.',
     bullets: [
-      'Developed, as part of a team of three, an AI agent that performs prospectivity analyses on potential areas of interest.',
-      'Built tools that let agents view, process, and analyze raster and vector data, and find, read, and view mineral exploration reports from internal databases.',
-      'Built a data pipeline for training a variety of prospectivity machine learning models on raster and vector data.',
+      "Co-developed (team of 3) an LLM agent, used by the company's principal geologist, that automates mineral prospectivity analysis (predicting where deposits are likely) from geospatial data and technical reports.",
+      'Built 20+ MCP tools for processing and analyzing geospatial raster and vector data, plus retrieval tools to search, parse, and view 100,000+ exploration reports from internal databases.',
+      'Built a Python data pipeline that reduces 100+ GB of multi-source raster and vector data into model-ready training sets for multiple prospectivity ML models.',
+      'Developed a system that generates prospectivity inference maps on demand for AI agents, cutting generation time by 10x.',
     ],
   },
   {
