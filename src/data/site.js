@@ -37,10 +37,15 @@ export const experience = [
     id: 'earthdynamicsai',
     dates: 'May 2026 – Present',
     place: 'Vancouver, BC',
-    title: 'Data Engineer',
+    title: 'AI Engineer (official title: Data Engineer)',
     org: 'Earth Dynamics AI',
     orgUrl: 'https://earthdynamics.ai',
-    bullets: [],
+    summary: 'AI agent and ML pipeline for mineral prospectivity analysis.',
+    bullets: [
+      'Developed, as part of a team of three, an AI agent that performs prospectivity analyses on potential areas of interest.',
+      'Built tools that let agents view, process, and analyze raster and vector data, and find, read, and view mineral exploration reports from internal databases.',
+      'Built a data pipeline for training a variety of prospectivity machine learning models on raster and vector data.',
+    ],
   },
   {
     id: 'ubc',
