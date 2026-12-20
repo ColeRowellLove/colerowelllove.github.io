@@ -40,10 +40,11 @@ export const experience = [
     title: 'Data Engineer',
     org: 'Earth Dynamics AI',
     orgUrl: 'https://earthdynamics.ai',
-    summary: 'AI agent for prospectivity analysis of potential areas of interest.',
+    summary: 'AI agent and ML pipeline for mineral prospectivity analysis.',
     bullets: [
       'Developed, as part of a team of three, an AI agent that performs prospectivity analyses on potential areas of interest.',
-      'Built tools that let agents view, process, and analyze raster and vector geospatial data.',
+      'Built tools that let agents view, process, and analyze raster and vector data, and find, read, and view mineral exploration reports from internal databases.',
+      'Built a data pipeline for training a variety of prospectivity machine learning models on raster and vector data.',
     ],
   },
   {
